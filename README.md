@@ -26,7 +26,7 @@ This project is based on the assignment [Final Project Task 1](https://meds-eds-
 
 - **Land cover:** Produced by Impact Observatory, ESRI, and Microsoft from Sentinel-2 imagery and hosted by the [MPC data catalog](https://planetarycomputer.microsoft.com/dataset/io-lulc-annual-v02), the Impact Observatory 10 m Annual Land Use Land Cover (9-class) V2 map categorizes land cover type into 9 classes at a 10 meter resolution with an average accuracy of 75%. It is accessed through the Microsoft Planetary Computer (MPC) STAC catalog in the analysis.
 
-- **Land cover classes** This CSV file contains the code, name, and official color of the land cover classes in the Impact Observatory 10 m Annual Land Use Land Cover (9-class) V2 map.  It was generated from the metadata of the land cover raster obtained from the IO 10 m Annual Land Use Land Cover (9-class) V2 map
+- **Land cover classes** This CSV file contains the code, name, and official color of the land cover classes in the Impact Observatory 10 m Annual Land Use Land Cover (9-class) V2 map.  It was generated from the metadata of the land cover raster obtained from the IO 10 m Annual Land Use Land Cover (9-class) V2 map for this analysis. 
 
 - **California state border:** Downloaded from the [U.S. Census Bureau](https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2016.html.), this shapefile contains the legal boundaries of the state of California.
 
