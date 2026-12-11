@@ -13,8 +13,6 @@ This project is based on the assignment [Final Project Task 1](https://meds-eds-
 |`README.md` | README for this repository| 
 |`eaton-palisades-fires.ipynb` | Combined analysis document of false-color imagery and land cover statistics|
 |`eaton-palisades-fires.pdf` | Exportable combined analysis document|
-|`false-color-imagery.ipynb` | Analysis document generating false-color imagery of burnscars |
-|`land-cover-stats.ipynb` | Analysis document of land cover statistics within burn areas |
 |`.gitignore` | Untracked files |
 |`LICENSE` | MIT Use License for contents of this repository|
 
